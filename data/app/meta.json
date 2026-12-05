@@ -1,7 +1,7 @@
 {
   "schema": 4,
-  "run_start": "2026-12-04T04:38:04",
-  "exported_at": "2026-12-04T04:49:48",
+  "run_start": "2026-12-05T12:18:35",
+  "exported_at": "2026-12-05T12:33:43",
   "period": "quarterly",
   "tickers_requested": 610,
   "tickers_with_data": 603,
@@ -15,10 +15,10 @@
     "WBD"
   ],
   "rows": {
-    "metrics_long.parquet": 578982,
-    "valuation_history.parquet": 356627,
-    "facts_growth.parquet": 676441,
-    "facts_full.parquet": 1167394,
+    "metrics_long.parquet": 579069,
+    "valuation_history.parquet": 356686,
+    "facts_growth.parquet": 676552,
+    "facts_full.parquet": 1167583,
     "current_snapshot.parquet": 24884,
     "universe.parquet": 603
   },
@@ -38,7 +38,7 @@
     "directory": "tickers",
     "tickers": 603,
     "files": 1206,
-    "bytes": 196075824,
+    "bytes": 196107306,
     "core_frames": [
       "metrics_long",
       "valuation_history",
